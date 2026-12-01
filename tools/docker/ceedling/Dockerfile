@@ -6,7 +6,7 @@
 # The base image is pinned by digest; Debian packages come from the trixie release of that
 # image (stable security updates only).
 
-FROM ruby:4.0.8-slim-trixie@sha256:55d1710ff7d36fc88ce792c45b5e04145590c29ba220fb5f1e412b90766b19bf
+FROM ruby:4.0.9-slim-trixie@sha256:d8cb2c0714bdaba0f318af897a01d2dbde3cfa8e62d47e99cea55feb13c0e90d
 
 ARG CEEDLING_VERSION=1.1.9
 ARG GCOVR_VERSION=8.6
